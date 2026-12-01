@@ -71,6 +71,102 @@
       "conditionFrom": 0,
       "conditionTo": 0,
       "bgm": "bgm_048"
+    },
+    {
+      "eventId": 145,
+      "eventType": 11,
+      "worldId": 4145,
+      "name": "HOHOHO！向圣诞老人许下心愿",
+      "backgroundImageFileName": "6804",
+      "mainImageFileName": "145",
+      "logoImageFileName": "145",
+      "mainEnemySpineResourceId": "",
+      "mainEnemySpineScale": "",
+      "mainEnemySpineOffset": "",
+      "spineEffectFileName": "",
+      "spineEffectScale": "",
+      "spineEffectOffset": "",
+      "naviFileName": "",
+      "fromDate": "20261201030000",
+      "toDate": "20261218235959",
+      "rewardFromDate": "20261218235959",
+      "rewardToDate": "20261225235959",
+      "conditionType": 0,
+      "conditionFrom": 0,
+      "conditionTo": 0,
+      "bgm": "bgm_130"
+    },
+    {
+      "eventId": 147,
+      "eventType": 6,
+      "worldId": 4147,
+      "name": "復刻二丁板斧降临战",
+      "backgroundImageFileName": "90001",
+      "mainImageFileName": "147",
+      "logoImageFileName": "147",
+      "mainEnemySpineResourceId": "310591",
+      "mainEnemySpineScale": "1.2, 1.2",
+      "mainEnemySpineOffset": "-300, -150",
+      "spineEffectFileName": "",
+      "spineEffectScale": "",
+      "spineEffectOffset": "",
+      "naviFileName": "10320101",
+      "fromDate": "20261215030000",
+      "toDate": "20261231235959",
+      "rewardFromDate": "20261231235959",
+      "rewardToDate": "20270107235959",
+      "conditionType": 0,
+      "conditionFrom": 0,
+      "conditionTo": 0,
+      "bgm": ""
+    },
+    {
+      "eventId": 148,
+      "eventType": 19,
+      "worldId": 4148,
+      "name": "第11届极致绊成武斗宴",
+      "backgroundImageFileName": "903",
+      "mainImageFileName": "148",
+      "logoImageFileName": "148",
+      "mainEnemySpineResourceId": "",
+      "mainEnemySpineScale": "",
+      "mainEnemySpineOffset": "",
+      "spineEffectFileName": "",
+      "spineEffectScale": "",
+      "spineEffectOffset": "",
+      "naviFileName": "",
+      "fromDate": "20261225030000",
+      "toDate": "20261231235959",
+      "rewardFromDate": "20270101000000",
+      "rewardToDate": "20270107235959",
+      "conditionType": 0,
+      "conditionFrom": 0,
+      "conditionTo": 0,
+      "bgm": "bgm_069"
+    },
+    {
+      "eventId": 149,
+      "eventType": 11,
+      "worldId": 4149,
+      "name": "迎春金徐祭",
+      "backgroundImageFileName": "12401",
+      "mainImageFileName": "149",
+      "logoImageFileName": "149",
+      "mainEnemySpineResourceId": "",
+      "mainEnemySpineScale": "",
+      "mainEnemySpineOffset": "",
+      "spineEffectFileName": "",
+      "spineEffectScale": "",
+      "spineEffectOffset": "",
+      "naviFileName": "",
+      "fromDate": "20270101000000",
+      "toDate": "20270117235959",
+      "rewardFromDate": "20270117235959",
+      "rewardToDate": "20270124235959",
+      "conditionType": 0,
+      "conditionFrom": 0,
+      "conditionTo": 0,
+      "bgm": "bgm_131"
     }
   ],
   "assets": {
@@ -108,6 +204,56 @@
       "0": {
         "md5": "2b686a2264684ab3af71c0fb8995e175"
       }
+    },
+    "image/event/banner/1014501.png": {
+      "0": {
+        "md5": "cc8ee61b43d9b79527188b32c5503ad5"
+      }
+    },
+    "image/event/banner/1014503.png": {
+      "0": {
+        "md5": "2d771bc53bc4119b3cd6ce68fc09e00b"
+      }
+    },
+    "image/event/logo/145.png": {
+      "0": {
+        "md5": "cc8ee61b43d9b79527188b32c5503ad5"
+      }
+    },
+    "image/event/banner/1014701.png": {
+      "0": {
+        "md5": "f706ca8e760b19ad56edb9318b60e254"
+      }
+    },
+    "image/event/logo/147.png": {
+      "0": {
+        "md5": "f706ca8e760b19ad56edb9318b60e254"
+      }
+    },
+    "image/event/banner/1014801.png": {
+      "0": {
+        "md5": "4fa5533b2ebc6a5362bb4ab1df03592a"
+      }
+    },
+    "image/event/logo/148.png": {
+      "0": {
+        "md5": "e418eebe5e326f6436a661cb4469fcd9"
+      }
+    },
+    "image/event/banner/1014901.png": {
+      "0": {
+        "md5": "161f4ee5b64475955a5e0cb5f56686ae"
+      }
+    },
+    "image/event/banner/1014903.png": {
+      "0": {
+        "md5": "8b472b8c925464f5edecd48af2daad5c"
+      }
+    },
+    "image/event/logo/149.png": {
+      "0": {
+        "md5": "161f4ee5b64475955a5e0cb5f56686ae"
+      }
     }
   },
   "assets1": {
@@ -144,6 +290,56 @@
     "image/event/logo/144.png": {
       "0": {
         "md5": "3938150e0d5c2c40c0d51b882a7533ca"
+      }
+    },
+    "image/event/banner/1014501.png": {
+      "0": {
+        "md5": "2323a07d5440f56ae370cf1722b826af"
+      }
+    },
+    "image/event/banner/1014503.png": {
+      "0": {
+        "md5": "3a16e41f91fdf811182034ea84bf91af"
+      }
+    },
+    "image/event/logo/145.png": {
+      "0": {
+        "md5": "2323a07d5440f56ae370cf1722b826af"
+      }
+    },
+    "image/event/banner/1014701.png": {
+      "0": {
+        "md5": "24b105946ed260a76ad41f0c7871b313"
+      }
+    },
+    "image/event/logo/147.png": {
+      "0": {
+        "md5": "24b105946ed260a76ad41f0c7871b313"
+      }
+    },
+    "image/event/banner/1014801.png": {
+      "0": {
+        "md5": "90d9646f8a1aac0f87bee3e2cc032105"
+      }
+    },
+    "image/event/logo/148.png": {
+      "0": {
+        "md5": "605da34320acdf75b96b1885d6bd0b48"
+      }
+    },
+    "image/event/banner/1014901.png": {
+      "0": {
+        "md5": "733f1e11550c2c889ebf6e9265a2aa10"
+      }
+    },
+    "image/event/banner/1014903.png": {
+      "0": {
+        "md5": "aecf29b4d85e2520aa4e94ffaf551bce"
+      }
+    },
+    "image/event/logo/149.png": {
+      "0": {
+        "md5": "733f1e11550c2c889ebf6e9265a2aa10"
       }
     }
   },
@@ -217,6 +413,114 @@
       "weekTypes": "",
       "fromDate": "",
       "toDate": "20261130235959",
+      "startTime": "",
+      "endTime": ""
+    },
+    {
+      "worldId": 4145,
+      "areaId": 414501,
+      "name": "向圣诞老人许下心愿",
+      "text": "此处为交换道具收集活动的地区",
+      "eventAreaType": 0,
+      "fileName": "101",
+      "rewardItemType": 0,
+      "rewardItemId": 0,
+      "rewardItemCount": 0,
+      "targetItemTypes": "0",
+      "targetItemIds": "0",
+      "weekTypes": "",
+      "fromDate": "",
+      "toDate": "20261218235959",
+      "startTime": "",
+      "endTime": ""
+    },
+    {
+      "worldId": 4145,
+      "areaId": 414502,
+      "name": "向圣诞老人许下心愿-后半战",
+      "text": "",
+      "eventAreaType": 1,
+      "fileName": "101",
+      "rewardItemType": 0,
+      "rewardItemId": 0,
+      "rewardItemCount": 0,
+      "targetItemTypes": "0",
+      "targetItemIds": "0",
+      "weekTypes": "",
+      "fromDate": "20261210030000",
+      "toDate": "20261218235959",
+      "startTime": "",
+      "endTime": ""
+    },
+    {
+      "worldId": 4147,
+      "areaId": 414701,
+      "name": "EVENT",
+      "text": "此处为降临战活动的地区",
+      "eventAreaType": 0,
+      "fileName": "101",
+      "rewardItemType": 0,
+      "rewardItemId": 0,
+      "rewardItemCount": 0,
+      "targetItemTypes": "710,710,710,710",
+      "targetItemIds": "5001102,5001103,5001105,5014702",
+      "weekTypes": "",
+      "fromDate": "",
+      "toDate": "20261231235959",
+      "startTime": "",
+      "endTime": ""
+    },
+    {
+      "worldId": 4147,
+      "areaId": 414702,
+      "name": "HELL",
+      "text": "此处为降临战活动的地区",
+      "eventAreaType": 0,
+      "fileName": "101",
+      "rewardItemType": 0,
+      "rewardItemId": 0,
+      "rewardItemCount": 0,
+      "targetItemTypes": "710,710,710,710",
+      "targetItemIds": "5001102,5001103,5001105,5014702",
+      "weekTypes": "",
+      "fromDate": "",
+      "toDate": "20261231235959",
+      "startTime": "",
+      "endTime": ""
+    },
+    {
+      "worldId": 4149,
+      "areaId": 414901,
+      "name": "迎春金徐祭",
+      "text": "此处为交换道具收集活动的地区",
+      "eventAreaType": 0,
+      "fileName": "101",
+      "rewardItemType": 0,
+      "rewardItemId": 0,
+      "rewardItemCount": 0,
+      "targetItemTypes": "0",
+      "targetItemIds": "0",
+      "weekTypes": "",
+      "fromDate": "",
+      "toDate": "20270117235959",
+      "startTime": "",
+      "endTime": ""
+    },
+    {
+      "worldId": 4149,
+      "areaId": 414902,
+      "name": "迎春金徐祭-后半战",
+      "text": "",
+      "eventAreaType": 1,
+      "fileName": "101",
+      "rewardItemType": 0,
+      "rewardItemId": 0,
+      "rewardItemCount": 0,
+      "targetItemTypes": "0",
+      "targetItemIds": "0",
+      "weekTypes": "",
+      "fromDate": "20270111030000",
+      "toDate": "20270117235959",
       "startTime": "",
       "endTime": ""
     }
